@@ -1,0 +1,54 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":13208,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"E:/GITHUB/Get_ Slip_MobileApplication/test/parser_points_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading E:/GITHUB/Get_ Slip_MobileApplication/test/parser_points_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":3}
+{"suite":{"id":2,"platform":"vm","path":"E:/GITHUB/Get_ Slip_MobileApplication/test/widget_test.dart"},"type":"suite","time":14}
+{"test":{"id":3,"name":"loading E:/GITHUB/Get_ Slip_MobileApplication/test/widget_test.dart","suiteID":2,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":14}
+{"count":2,"time":17,"type":"allSuites"}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+lib/screens/home/home_screen.dart:12:8: Error: Error when reading 'lib/widgets/receipt_list_tile.dart': The system cannot find the file specified.
+
+import 'package:get_slip_mobile_application/widgets/receipt_list_tile.dart';
+       ^
+lib/screens/receipts/my_receipts_screen.dart:10:8: Error: Error when reading 'lib/widgets/receipt_list_tile.dart': The system cannot find the file specified.
+
+import 'package:get_slip_mobile_application/widgets/receipt_list_tile.dart';
+       ^
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3969}
+{"group":{"id":4,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":null,"column":null,"url":null},"type":"group","time":3974}
+{"group":{"id":5,"suiteID":0,"parentID":4,"name":"ReceiptParser Tests","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":8,"column":3,"url":"file:///E:/GITHUB/Get_%20Slip_MobileApplication/test/parser_points_test.dart"},"type":"group","time":3975}
+{"test":{"id":6,"name":"ReceiptParser Tests parses basic receipt text correctly","suiteID":0,"groupIDs":[4,5],"metadata":{"skip":false,"skipReason":null},"line":9,"column":5,"url":"file:///E:/GITHUB/Get_%20Slip_MobileApplication/test/parser_points_test.dart"},"type":"testStart","time":3975}
+{"testID":6,"error":"Expected: <7>\n  Actual: <8>\n","stackTrace":"package:matcher                                     expect\npackage:flutter_test/src/widget_tester.dart 473:18  expect\ntest\\parser_points_test.dart 23:7                   main.<fn>.<fn>\n","isFailure":true,"type":"error","time":4105}
+{"testID":6,"result":"failure","skipped":false,"hidden":false,"type":"testDone","time":4106}
+{"test":{"id":7,"name":"ReceiptParser Tests deals with complex or confusing items","suiteID":0,"groupIDs":[4,5],"metadata":{"skip":false,"skipReason":null},"line":36,"column":5,"url":"file:///E:/GITHUB/Get_%20Slip_MobileApplication/test/parser_points_test.dart"},"type":"testStart","time":4107}
+{"testID":7,"error":"Expected: <2025>\n  Actual: <2027>\n","stackTrace":"package:matcher                                     expect\npackage:flutter_test/src/widget_tester.dart 473:18  expect\ntest\\parser_points_test.dart 46:7                   main.<fn>.<fn>\n","isFailure":true,"type":"error","time":4125}
+{"testID":7,"result":"failure","skipped":false,"hidden":false,"type":"testDone","time":4125}
+{"group":{"id":8,"suiteID":0,"parentID":4,"name":"PointsService Tests","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":56,"column":3,"url":"file:///E:/GITHUB/Get_%20Slip_MobileApplication/test/parser_points_test.dart"},"type":"group","time":4126}
+{"test":{"id":9,"name":"PointsService Tests calculates correct points based on total","suiteID":0,"groupIDs":[4,8],"metadata":{"skip":false,"skipReason":null},"line":63,"column":5,"url":"file:///E:/GITHUB/Get_%20Slip_MobileApplication/test/parser_points_test.dart"},"type":"testStart","time":4126}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4134}
+{"test":{"id":10,"name":"PointsService Tests creates earned transaction correctly","suiteID":0,"groupIDs":[4,8],"metadata":{"skip":false,"skipReason":null},"line":70,"column":5,"url":"file:///E:/GITHUB/Get_%20Slip_MobileApplication/test/parser_points_test.dart"},"type":"testStart","time":4134}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4148}
+{"test":{"id":11,"name":"PointsService Tests creates redemption transaction correctly","suiteID":0,"groupIDs":[4,8],"metadata":{"skip":false,"skipReason":null},"line":89,"column":5,"url":"file:///E:/GITHUB/Get_%20Slip_MobileApplication/test/parser_points_test.dart"},"type":"testStart","time":4149}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4154}
+lib/app.dart:19:14: Error: Type 'GoRouter' not found.
+  late final GoRouter _router;
+             ^^^^^^^^
+test/widget_test.dart:16:35: Error: Couldn't find constructor 'GetSlipApp'.
+    await tester.pumpWidget(const GetSlipApp());
+                                  ^^^^^^^^^^
+lib/app.dart:19:14: Error: 'GoRouter' isn't a type.
+  late final GoRouter _router;
+             ^^^^^^^^
+lib/screens/receipts/my_receipts_screen.dart:128:36: Error: The method 'ReceiptListTile' isn't defined for the type '_ReceiptList'.
+ - '_ReceiptList' is from 'package:get_slip_mobile_application/screens/receipts/my_receipts_screen.dart' ('lib/screens/receipts/my_receipts_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'ReceiptListTile'.
+                      (receipt) => ReceiptListTile(
+                                   ^^^^^^^^^^^^^^^
+lib/screens/receipts/my_receipts_screen.dart:138:22: Error: The argument type 'List<dynamic>' can't be assigned to the parameter type 'List<Widget>'.
+ - 'List' is from 'dart:core'.
+ - 'Widget' is from 'package:flutter/src/widgets/framework.dart' ('/D:/Development/Flutter/flutter/packages/flutter/lib/src/widgets/framework.dart').
+                    .toList(),
+                     ^
+{"testID":3,"error":"Failed to load \"E:/GITHUB/Get_ Slip_MobileApplication/test/widget_test.dart\":\nCompilation failed for testPath=E:/GITHUB/Get_ Slip_MobileApplication/test/widget_test.dart: lib/screens/home/home_screen.dart:12:8: Error: Error when reading 'lib/widgets/receipt_list_tile.dart': The system cannot find the file specified.\n\nimport 'package:get_slip_mobile_application/widgets/receipt_list_tile.dart';\n       ^\nlib/screens/receipts/my_receipts_screen.dart:10:8: Error: Error when reading 'lib/widgets/receipt_list_tile.dart': The system cannot find the file specified.\n\nimport 'package:get_slip_mobile_application/widgets/receipt_list_tile.dart';\n       ^\nlib/app.dart:19:14: Error: Type 'GoRouter' not found.\n  late final GoRouter _router;\n             ^^^^^^^^\ntest/widget_test.dart:16:35: Error: Couldn't find constructor 'GetSlipApp'.\n    await tester.pumpWidget(const GetSlipApp());\n                                  ^^^^^^^^^^\nlib/app.dart:19:14: Error: 'GoRouter' isn't a type.\n  late final GoRouter _router;\n             ^^^^^^^^\nlib/screens/receipts/my_receipts_screen.dart:128:36: Error: The method 'ReceiptListTile' isn't defined for the type '_ReceiptList'.\n - '_ReceiptList' is from 'package:get_slip_mobile_application/screens/receipts/my_receipts_screen.dart' ('lib/screens/receipts/my_receipts_screen.dart').\nTry correcting the name to the name of an existing method, or defining a method named 'ReceiptListTile'.\n                      (receipt) => ReceiptListTile(\n                                   ^^^^^^^^^^^^^^^\nlib/screens/receipts/my_receipts_screen.dart:138:22: Error: The argument type 'List<dynamic>' can't be assigned to the parameter type 'List<Widget>'.\n - 'List' is from 'dart:core'.\n - 'Widget' is from 'package:flutter/src/widgets/framework.dart' ('/D:/Development/Flutter/flutter/packages/flutter/lib/src/widgets/framework.dart').\n                    .toList(),\n                     ^\n.","stackTrace":"","isFailure":false,"type":"error","time":9184}
+{"testID":3,"result":"error","skipped":false,"hidden":false,"type":"testDone","time":9185}
+{"success":false,"type":"done","time":9188}
